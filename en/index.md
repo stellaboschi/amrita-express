@@ -11,7 +11,7 @@ Unique.
 Stella needs to write to live. To somehow confront her own complexity. Too many times she has missed the rhythm of reading and writing, re-reading and rewriting, one day after the next.  
 Now, she will strive to always be herself.  
 
-Solitude, determination, and hope.  
+Solitude, determination and hope.  
 Amrita Express.  
 
 <p align="center">
