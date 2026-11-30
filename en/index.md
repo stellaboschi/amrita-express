@@ -36,8 +36,8 @@ _Listen to the sounds that shaped this journey:_
 This blog is a clumsy literary experiment; it does not recount real events but invented stories, gathering random words that do not deserve to be called poems. However, the gratitude scattered throughout is sincere.  
 
 This English edition is a collaborative project between the author and Google’s Gemini 3 Flash. Together, we try to refine the fragments, seeking to preserve the essence of the original written voice (which you can read in its original Italian version [here](https://stellaboschi.io/amrita-express/it/)).  
-  
-For the broader context on authorship and collaboration across all projects, visit the [main hub](https://stellaboschi.io/).
+    
+For the broader context on authorship and collaboration across all projects, see [the full authorship note](https://stellaboschi.io/#note-on-collaboration--authorship).
 
 ---
 
