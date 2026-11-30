@@ -35,7 +35,7 @@ _Listen to the sounds that shaped this journey:_
 ### Author's Note
 This blog is a writing experiment that struggles even to define itself as such: it does not recount real events, but rather invented stories—assembling narratives and fragments that hardly merit the label of a literary work. And yet, the gratitude scattered here and there throughout it is profoundly sincere.  
 
-The English edition is a collaborative project between the author and Google’s Gemini 3 Flash. Together, we try to refine the fragments, seeking to preserve the essence of the original written voice (which you can read in its original Italian version [here](https://stellaboschi.io/amrita-express/it/)).  
+The English edition is a collaborative project between the author and Google’s artificial intelligence technologies, Gemini. Together, we try to refine the fragments, seeking to preserve the essence of the original written voice (which you can read in its original Italian version [here](https://stellaboschi.io/amrita-express/it/)).  
     
 For the broader context on authorship and collaboration across all projects, see [the full authorship note](https://stellaboschi.io/#note-on-collaboration--authorship).
 
