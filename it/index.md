@@ -33,7 +33,7 @@ _Listen to the sounds that shaped this journey:_
 ---
 
 ### Nota dell'Autrice
-Questo blog è un maldestro esperimento letterario, non racconta fatti reali ma storie inventate e raccoglie parole a caso che non meritano di essere definite poesie. Tuttavia, i ringraziamenti in esso disseminati sono sinceri.  
+Questo blog è un esperimento di scrittura che fatica persino a definirsi tale: non racconta fatti reali, bensì storie inventate, assemblando narrazioni e frammenti che difficilmente meriterebbero l’etichetta di opera letteraria. Eppure, la gratitudine che vi si trova sparsa qua e là è profondamente sincera.    
 
 ---
 
