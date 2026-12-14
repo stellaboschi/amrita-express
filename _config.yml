@@ -2,3 +2,6 @@ title: ""
 description: "Stella's Journey: a narrative path through solitude and hope. Amrita Express project." 
 baseurl: "/amrita-express"
 url: "https://stellaboschi.io"
+
+plugins:
+  - jekyll-sitemap
