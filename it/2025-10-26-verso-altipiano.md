@@ -48,7 +48,7 @@ Ma attenzione, per arrivare in questo luogo perfetto, definitivo, ultimo, è nec
 *Soundtrack - We Can Be Strong, Willy Mason (per la salita)*
 
 <p align="center"> 
-  <img src="../Assets/ontheway_flying_amrita.jpg" alt="Decorative divider: Dark silhouette of Flying Amrita leaping over the Alpine ridge of Marmora. Inspired by Natsumi Hayashi's photography, the image symbolizes a leap toward freedom and the spirit of the Amrita Express project."> 
+  <img src="../Assets/ontheway_flying_amrita_SB.jpg" alt="Decorative divider: Dark silhouette of Flying Amrita leaping over the Alpine ridge of Marmora. Inspired by Natsumi Hayashi's photography, the image symbolizes a leap toward freedom and the spirit of the Amrita Express project."> 
   <br> 
   <em>Flying Amrita</em> 
 </p>
