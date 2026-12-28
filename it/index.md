@@ -37,8 +37,8 @@ Questo blog è un esperimento di scrittura che fatica persino a definirsi tale: 
 
 ---
 
-[← Return to Amrita Express](https://stellaboschi.github.io/amrita-express/)  
+[← Return to Amrita Express](https://stellaboschi.io/amrita-express/)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
